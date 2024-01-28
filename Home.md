@@ -2,7 +2,7 @@
 ```javascript
 com
 ㄴ example
-    ㄴ graduation
+    ㄴ petition
         ㄴ domain
         |   ㄴ account
         |   | ㄴ controller
